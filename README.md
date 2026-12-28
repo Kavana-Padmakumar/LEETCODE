@@ -13,6 +13,7 @@
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 ## String
 |  |
 | ------- |
