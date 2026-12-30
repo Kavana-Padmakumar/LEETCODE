@@ -8,6 +8,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1313-decompress-run-length-encoded-list](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1313-decompress-run-length-encoded-list) |
+| [1331-rank-transform-of-an-array](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 ## Math
 |  |
 | ------- |
@@ -23,4 +24,12 @@
 |  |
 | ------- |
 | [1323-maximum-69-number](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1323-maximum-69-number) |
+## Hash Table
+|  |
+| ------- |
+| [1331-rank-transform-of-an-array](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+## Sorting
+|  |
+| ------- |
+| [1331-rank-transform-of-an-array](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 <!---LeetCode Topics End-->
