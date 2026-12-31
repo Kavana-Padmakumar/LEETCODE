@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
+| [1332-remove-palindromic-subsequences](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1332-remove-palindromic-subsequences) |
 ## Greedy
 |  |
 | ------- |
@@ -32,4 +33,8 @@
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [1332-remove-palindromic-subsequences](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1332-remove-palindromic-subsequences) |
 <!---LeetCode Topics End-->
