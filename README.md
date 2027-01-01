@@ -9,6 +9,7 @@
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1313-decompress-run-length-encoded-list](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1313-decompress-run-length-encoded-list) |
 | [1331-rank-transform-of-an-array](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Math
 |  |
 | ------- |
@@ -33,8 +34,21 @@
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Two Pointers
 |  |
 | ------- |
 | [1332-remove-palindromic-subsequences](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1332-remove-palindromic-subsequences) |
+## Binary Search
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Matrix
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 <!---LeetCode Topics End-->
