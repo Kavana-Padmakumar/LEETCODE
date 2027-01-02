@@ -17,6 +17,7 @@
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1323-maximum-69-number](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1323-maximum-69-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String
 |  |
 | ------- |
@@ -51,4 +52,8 @@
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Kavana-Padmakumar/LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
